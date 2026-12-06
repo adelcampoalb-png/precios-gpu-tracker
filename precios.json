@@ -629,6 +629,13 @@
       "tienda": "PcComponentes (Gigabyte Gaming OC 8GB GDDR6)",
       "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-8gb-gddr6-fsr-4",
       "nota": "Sin cambios vs ultimo registro (394,99 EUR). No se encontro confirmacion fiable de un precio distinto hoy en PcComponentes/Amazon.es/idealo.es (resultados de busqueda sin fecha clara, modelos 16GB mas caros desde ~479 EUR). WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 394.99,
+      "tienda": "PcComponentes (Gigabyte Gaming OC 8GB GDDR6)",
+      "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-amd-radeon-rx-9060-xt-gaming-oc-8gb-gddr6-fsr-4",
+      "nota": "Sin cambios vs ultimo registro (394,99 EUR). WebSearch reconfirma el mismo precio y valoracion (4,8/5, ~95 opiniones) en PcComponentes. Variante 16GB desde ~470-480 EUR (no es la mas barata). No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ],
   "NVIDIA RTX 5060 Ti": [
@@ -1261,6 +1268,13 @@
       "tienda": "PcComponentes (Zotac Gaming Twin Edge 8GB, no-OC)",
       "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5060-ti-twin-edge-8gb-gddr7-reflex-2-rtx-ai-dlss4",
       "nota": "Sin cambios vs ultimo registro (391,99 EUR). Busqueda de hoy muestra snapshots dispares sin fecha (Palit Dual 8GB ~359 EUR no reconfirmado por segundo dia consecutivo; Zotac Twin Edge aparece tambien a 429,59 EUR en otra pagina). No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 391.99,
+      "tienda": "PcComponentes (Zotac Gaming Twin Edge 8GB, no-OC)",
+      "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5060-ti-twin-edge-8gb-gddr7-reflex-2-rtx-ai-dlss4",
+      "nota": "No se pudo reconfirmar el precio exacto hoy: WebSearch devuelve snapshots dispares y sin fecha fiable para modelos 8GB (desde 359 EUR hasta 474,90 EUR segun pagina). Un listado de Palit Dual 8GB a 359 EUR aparece marcado como 'minimo historico' pero corresponde a una captura antigua (fecha de entrega prevista en julio), por lo que no se usa para actualizar el precio de hoy. Se mantiene ultimo precio conocido (391,99 EUR) sin evidencia fiable de cambio. No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ],
   "NVIDIA RTX 5070": [
@@ -1881,6 +1895,13 @@
       "tienda": "PcComponentes (Zotac Gaming Twin Edge 12GB GDDR7, PVPR 715,65 EUR)",
       "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5070-twin-edge-12-gb-gddr7-reflex-2-rtx-ai-dlss4",
       "nota": "Sin cambios: WebSearch de hoy reconfirma 654,90 EUR en PcComponentes para el mismo modelo Zotac Twin Edge 12GB. No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 654.9,
+      "tienda": "PcComponentes (Zotac Gaming Twin Edge 12GB GDDR7, PVPR 715,65 EUR)",
+      "url": "https://www.pccomponentes.com/tarjeta-grafica-zotac-gaming-geforce-rtx-5070-twin-edge-12-gb-gddr7-reflex-2-rtx-ai-dlss4",
+      "nota": "Sin cambios: WebSearch reconfirma 654,90 EUR en PcComponentes para el mismo modelo. Se detecta mencion de una oferta flash del 4 de diciembre en Xataka ('baja de 550 euros') pero sin precio final confirmable y de dos dias antes de hoy, por lo que no se usa. No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ],
   "AMD Radeon RX 9070": [
@@ -2502,6 +2523,13 @@
       "tienda": "PcComponentes (Gigabyte Gaming OC 16GB GDDR6)",
       "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4",
       "nota": "Sin cambios vs ultimo registro (669,00 EUR). Comparadores de precios (gpuprix/gpupricehistory) muestran rangos dispares (655-709 EUR segun fecha) sin confirmar PcComponentes directamente. No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 669.0,
+      "tienda": "PcComponentes (Gigabyte Gaming OC 16GB GDDR6)",
+      "url": "https://www.pccomponentes.com/tarjeta-grafica-gigabyte-amd-radeon-rx-9070-gaming-oc-16gb-gddr6-fsr-4",
+      "nota": "Sin cambios vs ultimo registro (669,00 EUR). WebSearch reconfirma el mismo precio para el modelo Gigabyte Gaming OC 16GB en PcComponentes. No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ],
   "AMD Ryzen 5 5600XT": [
@@ -3122,6 +3150,13 @@
       "tienda": "PcComponentes",
       "url": "https://www.pccomponentes.com/procesador-amd-ryzen-5-5600xt-37ghz",
       "nota": "Sin cambios: WebSearch de hoy reconfirma 152,90 EUR en PcComponentes (valoracion 4,8/5, 84 opiniones). No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 152.9,
+      "tienda": "PcComponentes",
+      "url": "https://www.pccomponentes.com/procesador-amd-ryzen-5-5600xt-37ghz",
+      "nota": "Sin cambios: WebSearch reconfirma 152,90 EUR en PcComponentes (4,7/5, 82 opiniones). No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ],
   "AMD Ryzen 5 5600": [
@@ -3742,6 +3777,13 @@
       "tienda": "PcComponentes (version OEM/bulk, la mas economica encontrada)",
       "url": "https://www.pccomponentes.com/procesador-amd-ryzen-5-5600-3-5ghz-4-4ghz-oem",
       "nota": "Sin cambios: WebSearch de hoy reconfirma 115,75 EUR para la version OEM en PcComponentes. Version Box mas cara (139,90-159 EUR segun snapshot). No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 115.75,
+      "tienda": "PcComponentes (version OEM/bulk, la mas economica encontrada)",
+      "url": "https://www.pccomponentes.com/procesador-amd-ryzen-5-5600-3-5ghz-4-4ghz-oem",
+      "nota": "Sin cambios: WebSearch reconfirma 115,75 EUR para la version OEM en PcComponentes. Version Box mas cara (144-150 EUR segun snapshot). No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ],
   "AMD Ryzen 5 5600X": [
@@ -4362,6 +4404,13 @@
       "tienda": "PcComponentes (version Box, PN 100-100000065BOX, vendido directamente por PcComponentes)",
       "url": "https://www.pccomponentes.com/procesador-amd-ryzen-5-5600x-3-7ghz",
       "nota": "Sin cambios: WebSearch de hoy reconfirma 158,06 EUR en PcComponentes (PVPR 376 EUR). Articulos de ofertas puntuales antiguas mencionan minimos historicos de 131-150 EUR en Amazon/PcComponentes pero no se reconfirman como vigentes hoy. WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 158.06,
+      "tienda": "PcComponentes (version Box, PN 100-100000065BOX, vendido directamente por PcComponentes)",
+      "url": "https://www.pccomponentes.com/procesador-amd-ryzen-5-5600x-3-7ghz",
+      "nota": "Sin cambios: WebSearch reconfirma 158,06 EUR en PcComponentes (PVPR 376 EUR, 4,8/5, ~4699 opiniones). Articulos de 3DJuegos/VidaExtra mencionan una oferta puntual anterior a 149,89 EUR ('minimo historico') y otra mas antigua a 131 EUR en Amazon con stock limitado, pero no se confirman como vigentes hoy (fecha no verificable, posible contenido desactualizado). Se mantiene el precio actualmente visible en la ficha de PcComponentes. No se encontraron precios verificables en Amazon.es ni idealo.es. WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ],
   "Kit RAM DDR4 3200MHz 2x16GB (32GB total)": [
@@ -4987,6 +5036,13 @@
       "tienda": "PcComponentes (Corsair Vengeance LPX CMK32GX4M2E3200C16, CL16)",
       "url": "https://www.pccomponentes.com/memorias-ram/corsair/kit-2x16gb",
       "nota": "Sin cambios: WebSearch de hoy reconfirma 269,95 EUR en PcComponentes para el mismo kit (valoracion 4,8/5, +3200 opiniones). WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 269.95,
+      "tienda": "PcComponentes (Corsair Vengeance LPX CMK32GX4M2E3200C16, CL16)",
+      "url": "https://www.pccomponentes.com/memorias-ram/corsair/kit-2x16gb",
+      "nota": "Sin cambios: WebSearch reconfirma 269,95 EUR en PcComponentes para el mismo kit (4,8/5, +3200 opiniones). WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ],
   "Kit RAM DDR4 3200MHz 2x32GB (64GB total)": [
@@ -5612,6 +5668,13 @@
       "tienda": "PcComponentes (Crucial Pro CP2K32G4DFRA32A, CL22)",
       "url": "https://www.pccomponentes.com/crucial-ddr4-3200mhz-pc4-25600-64gb-2x32gb-cl22",
       "nota": "Sin cambios: WebSearch de hoy reconfirma 498,96 EUR en PcComponentes para el mismo kit Crucial Pro 2x32GB CL22. Una categoria distinta de la misma tienda mostraba 469,99 EUR, sin confirmar en la ficha directa del producto. WebFetch bloqueado (dominio no permitido en el proxy)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "precio_eur": 498.96,
+      "tienda": "PcComponentes (Crucial Pro CP2K32G4DFRA32A, CL22)",
+      "url": "https://www.pccomponentes.com/crucial-ddr4-3200mhz-pc4-25600-64gb-2x32gb-cl22",
+      "nota": "Sin cambios: WebSearch reconfirma 498,96 EUR en PcComponentes para el mismo kit (4,7/5, 5 opiniones). Patriot Viper Steel CL16 aparece a 509,99 EUR marcado como 'minimo historico' pero es un kit distinto y mas caro que el trackeado, por lo que no sustituye el precio. WebFetch bloqueado (dominio no permitido en el proxy)."
     }
   ]
 }
